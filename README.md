@@ -15,12 +15,12 @@ performance on Hyperliquid, using:
 ## Files
 
 ```
-├── trader_sentiment_analysis.ipynb   # Main notebook (Part A, B, C, Bonus) — run this
-├── README.md                         # This file
-├── WRITEUP.md                        # 1-page methodology / insights / strategy summary
+├── trader_sentiment_analysis.ipynb   
+├── README.md                         
+├── WRITEUP.md                       
 └── data/
-    ├── fear_greed_index.csv          # (add locally — not committed, see below)
-    └── historical_data.csv           # (add locally — not committed, see below)
+    ├── fear_greed_index.csv          
+    └── historical_data.csv           
 ```
 
 Raw CSVs aren't committed to the repo (the trade file is ~45MB). Place both CSVs in a `data/`
@@ -31,7 +31,7 @@ folder next to the notebook, or update the two path variables at the top of the 
 
 ```bash
 python3 -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
+source venv/bin/activate   
 
 pip install pandas numpy matplotlib seaborn scipy scikit-learn jupyter
 
